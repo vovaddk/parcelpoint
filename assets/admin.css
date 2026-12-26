@@ -1,0 +1,64 @@
+.parcelpoint-admin-picker .parcelpoint-picker {
+	max-inline-size: 25rem;
+	margin-block: 0 0.75rem;
+}
+
+.parcelpoint-admin-picker .parcelpoint-input {
+	min-block-size: 2.5rem;
+	font-size: 14px;
+}
+
+.parcelpoint-admin-picker .parcelpoint-kinds label {
+	min-block-size: 2rem;
+}
+
+.parcelpoint-measures {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 0.5rem 0.75rem;
+}
+
+.parcelpoint-measures label {
+	display: grid;
+	gap: 0.25rem;
+	align-content: end;
+}
+
+.parcelpoint-measures input {
+	inline-size: 100%;
+}
+
+.parcelpoint-panel[aria-busy="true"] .parcelpoint-panel-body {
+	opacity: 0.5;
+}
+
+.parcelpoint-problem {
+	color: #b32d2e;
+}
+
+.parcelpoint-problem:empty {
+	display: none;
+}
+
+.parcelpoint-number {
+	font-size: 1.25em;
+	font-weight: 600;
+}
+
+.parcelpoint-panel dl {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	gap: 0.25rem 0.75rem;
+}
+
+.parcelpoint-panel dd {
+	margin: 0;
+}
+
+@media (max-width: 782px) {
+
+	.parcelpoint-admin-picker .parcelpoint-input,
+	.parcelpoint-measures input {
+		font-size: 16px;
+	}
+}

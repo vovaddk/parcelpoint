@@ -1,0 +1,34 @@
+{
+  "name": "parcelpoint",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Development tools for the Parcelpoint WooCommerce plugin. The plugin itself has no build step.",
+  "license": "GPL-2.0-or-later",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "demo": "node scripts/demo.mjs",
+    "mock": "node mock/server.mjs",
+    "lint:js": "eslint .",
+    "lint:php": "node scripts/php.mjs vendor/bin/phpcs",
+    "stan": "node scripts/php.mjs vendor/bin/phpstan analyse --memory-limit=1G",
+    "test:unit": "node scripts/php.mjs vendor/bin/phpunit",
+    "test:sqlite": "node scripts/integration.mjs",
+    "test:integration": "docker compose run --rm integration",
+    "test:e2e": "playwright test --project=chromium --project=mobile",
+    "screenshots": "playwright test --project=screenshots",
+    "docker:demo": "docker compose up -d --wait wordpress mock && docker compose run --rm setup",
+    "docker:remove": "docker compose down -v",
+    "i18n": "node scripts/i18n.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.0",
+    "@playwright/test": "1.65.1",
+    "@wp-playground/cli": "3.1.72",
+    "eslint": "^10.17.0",
+    "globals": "^17.0.0"
+  }
+}

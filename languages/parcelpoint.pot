@@ -1,0 +1,664 @@
+msgid ""
+msgstr "Project-Id-Version: Parcelpoint\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Domain: parcelpoint\n"
+
+#. Plugin Name of the plugin
+#: parcelpoint.php:1
+msgid "Parcelpoint"
+msgstr ""
+
+#. Description of the plugin
+#: parcelpoint.php:1
+msgid "Unofficial WooCommerce extension for shipping to Nova Poshta branches and parcel lockers. Not affiliated with, endorsed or supported by Nova Poshta."
+msgstr ""
+
+#: src/Admin/OrderList.php:85
+msgid "Being created"
+msgstr ""
+
+#: src/Admin/OrderList.php:86
+msgid "Being checked"
+msgstr ""
+
+#: src/Admin/OrderList.php:87
+msgid "Failed"
+msgstr ""
+
+#. translators: %s: carrier.
+#: src/Admin/OrderList.php:106
+msgid "Create %s labels"
+msgstr ""
+
+#: src/Admin/OrderList.php:154
+msgid "None of these orders needs a label."
+msgstr ""
+
+#. translators: %d: number of labels.
+#: src/Admin/OrderList.php:156
+msgid "%d label is being created in the background. Problems are written to the notes of the order."
+msgid_plural "%d labels are being created in the background. Problems are written to the notes of the order."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/OrderPanel.php:80
+msgid "No answer from the shop. Please reload the page before you try again."
+msgstr ""
+
+#: src/Admin/OrderPanel.php:126
+msgid "Before a new label is requested, the shop looks once more for one from the last request."
+msgstr ""
+
+#. translators: %s: list of settings.
+#: src/Admin/OrderPanel.php:134 src/Shipment/LabelService.php:308
+msgid "Please complete the settings first: %s."
+msgstr ""
+
+#: src/Admin/OrderPanel.php:136 src/Admin/SettingsScreen.php:89
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:141
+msgid "The customer pays on delivery. This extension does not ask the carrier to collect money, so please arrange that yourself."
+msgstr ""
+
+#: src/Admin/OrderPanel.php:150
+msgid "Weight, kg"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:151
+msgid "Length, cm"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:152
+msgid "Width, cm"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:153
+msgid "Height, cm"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:154
+msgid "Declared value, UAH"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:157
+msgid "Create label"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:170
+msgid "The label is being created."
+msgstr ""
+
+#: src/Admin/OrderPanel.php:171
+msgid "The carrier did not answer clearly, so the label may exist. The shop looks for it in the background. No second label is created before that is known."
+msgstr ""
+
+#: src/Admin/OrderPanel.php:178
+msgid "Check now"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:193
+msgid "The data of this parcel was erased."
+msgstr ""
+
+#: src/Admin/OrderPanel.php:199
+msgid "Status"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:199
+msgid "Label created"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:200
+msgid "Cost"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:201
+msgid "Expected"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:213
+msgid "Print label"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:214
+msgid "Delete this label at the carrier? This cannot be undone."
+msgstr ""
+
+#: src/Admin/OrderPanel.php:215
+msgid "Delete label"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:226
+msgid "Only go on if your business cabinet shows no label for this order. The shop forgets the label and lets you create a new one. Nothing is deleted at the carrier."
+msgstr ""
+
+#: src/Admin/OrderPanel.php:227
+msgid "The cabinet has no such label"
+msgstr ""
+
+#: src/Admin/OrderPanel.php:252 src/Admin/OrderPanel.php:338 src/Admin/SettingsScreen.php:435
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: src/Admin/OrderPanel.php:315
+msgid "Weight and dimensions must be numbers above 0."
+msgstr ""
+
+#: src/Admin/OrderPanel.php:344 src/Shipment/LabelService.php:202
+msgid "This order has no label."
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:76
+msgid "Nova Poshta (Parcelpoint)"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:108
+msgid "Save the API key to load the senders"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:109
+msgid "Leave the order as it is"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:124
+msgid "Account"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:125
+msgid "Parcelpoint is an unofficial extension. It is not affiliated with Nova Poshta."
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:130 src/Settings.php:223
+msgid "API key"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:136
+msgid "Sender"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:144
+msgid "Phone of the sender"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:151
+msgid "Branch you ship from"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:156
+msgid "You pay the carrier"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:157
+msgid "Without cash needs a contract with the carrier."
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:160
+msgid "In cash"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:161
+msgid "Without cash"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:171
+msgid "Parcel"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:172
+msgid "Used for products without weight or dimensions."
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:174
+msgid "Weight of an item, kg"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:175
+msgid "Box length, cm"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:176
+msgid "Box width, cm"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:177
+msgid "Box height, cm"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:181
+msgid "Contents on the label"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:192
+msgid "Checkout and orders"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:197
+msgid "Address"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:198
+msgid "Street, city, region and postcode are optional for addresses in Ukraine. Orders with another shipping method are still refused without them."
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:204
+msgid "When the parcel was collected"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:211
+msgid "When the parcel was refused"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:218
+msgid "Branch directory"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:240
+msgid "Set in wp-config.php"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:243
+msgid "Saved. Type a new one to replace it"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:245
+msgid "Remove the saved key"
+msgstr ""
+
+#. translators: %s: name of a PHP constant.
+#: src/Admin/SettingsScreen.php:250
+msgid "Safer: define %s in wp-config.php. Then the key is not in the database."
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:281
+msgid "You can choose it as soon as the directory has been downloaded."
+msgstr ""
+
+#. translators: 1: number of cities, 2: number of points, 3: date and time.
+#: src/Admin/SettingsScreen.php:305
+msgid "%1$s cities, %2$s points, updated %3$s."
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:307
+msgid "Not downloaded yet. Until then the shipping method is not offered."
+msgstr ""
+
+#. translators: %s: message of the carrier.
+#: src/Admin/SettingsScreen.php:315
+msgid "The last download failed: %s"
+msgstr ""
+
+#. translators: %d: page number.
+#: src/Admin/SettingsScreen.php:322
+msgid "Downloading cities, page %d."
+msgstr ""
+
+#. translators: %d: page number.
+#: src/Admin/SettingsScreen.php:322
+msgid "Downloading points, page %d."
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:326
+msgid "Update now"
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:328
+msgid "The carrier needs a phone number, but the phone field of your checkout is not required. Customers will learn that only when they place the order."
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:351
+msgid "The API key was not saved: it consists of letters and digits only."
+msgstr ""
+
+#: src/Admin/SettingsScreen.php:379
+msgid "The phone of the sender was not saved: it is not a Ukrainian number."
+msgstr ""
+
+#. translators: %s: name of the field.
+#: src/Admin/SettingsScreen.php:398
+msgid "\"%s\" was not saved: it must be a number above 0."
+msgstr ""
+
+#. translators: %s: message of the carrier.
+#: src/Admin/SettingsScreen.php:424
+msgid "The senders could not be loaded: %s"
+msgstr ""
+
+#: src/Carrier/NovaPoshta/Client.php:65 src/Carrier/NovaPoshta/Client.php:93
+msgid "The API key is missing."
+msgstr ""
+
+#: src/Carrier/NovaPoshta/Client.php:100
+msgid "The carrier did not return a PDF file."
+msgstr ""
+
+#: src/Carrier/NovaPoshta/Client.php:145
+msgid "The carrier sent an answer that cannot be read."
+msgstr ""
+
+#: src/Carrier/NovaPoshta/Client.php:166
+msgid "The carrier refused without giving a reason."
+msgstr ""
+
+#: src/Carrier/NovaPoshta/Client.php:186
+msgid "The carrier cannot be reached."
+msgstr ""
+
+#: src/Carrier/NovaPoshta/Client.php:189
+msgid "The carrier did not answer in time."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: src/Carrier/NovaPoshta/Client.php:200
+msgid "The carrier answered with HTTP status %d."
+msgstr ""
+
+#: src/Carrier/NovaPoshta/NovaPoshta.php:54
+msgid "Nova Poshta"
+msgstr ""
+
+#: src/Carrier/NovaPoshta/NovaPoshta.php:126
+msgid "The carrier sent no price."
+msgstr ""
+
+#: src/Carrier/NovaPoshta/NovaPoshta.php:191
+msgid "The carrier did not accept the recipient."
+msgstr ""
+
+#: src/Carrier/NovaPoshta/NovaPoshta.php:238 src/Carrier/NovaPoshta/NovaPoshta.php:292
+msgid "The carrier confirmed the label but sent no number."
+msgstr ""
+
+#: src/Carrier/NovaPoshta/NovaPoshta.php:306
+msgid "The list of labels at the carrier could not be read to its end."
+msgstr ""
+
+#: src/Checkout/Assets.php:52
+msgid "City or village"
+msgstr ""
+
+#: src/Checkout/Assets.php:53
+msgid "Type the first letters, in Ukrainian or in Latin letters."
+msgstr ""
+
+#: src/Checkout/Assets.php:54
+msgid "Branch or parcel locker"
+msgstr ""
+
+#: src/Checkout/Assets.php:55
+msgid "Type the number or the street."
+msgstr ""
+
+#: src/Checkout/Assets.php:56
+msgid "Choose the city first."
+msgstr ""
+
+#: src/Checkout/Assets.php:57
+msgid "Show"
+msgstr ""
+
+#: src/Checkout/Assets.php:58
+msgid "All"
+msgstr ""
+
+#: src/Checkout/Assets.php:59
+msgid "Branches"
+msgstr ""
+
+#: src/Checkout/Assets.php:60
+msgid "Parcel lockers"
+msgstr ""
+
+#: src/Checkout/Assets.php:61
+msgid "Searching…"
+msgstr ""
+
+#: src/Checkout/Assets.php:62
+msgid "Nothing found."
+msgstr ""
+
+#. translators: %d: number of search results.
+#: src/Checkout/Assets.php:64
+msgid "Results: %d. Use the arrow keys to choose."
+msgstr ""
+
+#: src/Checkout/Assets.php:65
+msgid "The search does not work right now. Please try again."
+msgstr ""
+
+#: src/Checkout/Assets.php:66
+msgid "Please choose an entry from the list."
+msgstr ""
+
+#: src/Checkout/Assets.php:67 src/Checkout/Checkout.php:145
+msgid "Please choose a Nova Poshta branch or parcel locker."
+msgstr ""
+
+#: src/Checkout/Assets.php:68
+msgid "Your choice was not saved. Please choose again."
+msgstr ""
+
+#: src/Checkout/BlockCheckout.php:55
+msgid "Chosen city"
+msgstr ""
+
+#: src/Checkout/BlockCheckout.php:56 src/Checkout/BlockCheckout.php:68
+msgid "Chosen delivery point"
+msgstr ""
+
+#: src/Checkout/BlockCheckout.php:57
+msgid "Weight and sides of the parcel"
+msgstr ""
+
+#: src/Checkout/Checkout.php:150
+msgid "Your delivery point has changed in the meantime. Please choose it again and check the price."
+msgstr ""
+
+#: src/Checkout/Checkout.php:157
+msgid "This delivery point does not exist any more. Please choose another one."
+msgstr ""
+
+#: src/Checkout/Checkout.php:164
+msgid "Nova Poshta needs a Ukrainian phone number of the recipient, for example 067 123 45 67."
+msgstr ""
+
+#. translators: %s: list of address fields.
+#: src/Checkout/Checkout.php:191
+msgid "This shipping method needs your address. Please fill in: %s."
+msgstr ""
+
+#: src/Checkout/ClassicCheckout.php:52 src/Privacy.php:47
+msgid "Delivery point"
+msgstr ""
+
+#: src/Checkout/ShippingMethod.php:39
+msgid "Nova Poshta branch or parcel locker"
+msgstr ""
+
+#: src/Checkout/ShippingMethod.php:40
+msgid "The customer picks a branch or a parcel locker at the checkout. Unofficial extension, not affiliated with Nova Poshta."
+msgstr ""
+
+#: src/Checkout/ShippingMethod.php:44
+msgid "Name"
+msgstr ""
+
+#: src/Checkout/ShippingMethod.php:46
+msgid "Nova Poshta: branch or parcel locker"
+msgstr ""
+
+#: src/Checkout/ShippingMethod.php:49
+msgid "Tax status"
+msgstr ""
+
+#: src/Checkout/ShippingMethod.php:53
+msgid "Taxable"
+msgstr ""
+
+#: src/Checkout/ShippingMethod.php:54
+msgid "None"
+msgstr ""
+
+#: src/Checkout/ShippingMethod.php:58
+msgid "Live price"
+msgstr ""
+
+#: src/Checkout/ShippingMethod.php:60
+msgid "Ask the carrier for the price (only for shops that sell in hryvnias)"
+msgstr ""
+
+#: src/Checkout/ShippingMethod.php:64
+msgid "Fixed price"
+msgstr ""
+
+#: src/Checkout/ShippingMethod.php:66
+msgid "Used without a live price, until the customer has chosen a city, and when the carrier does not answer."
+msgstr ""
+
+#: src/Checkout/ShippingMethod.php:71
+msgid "Free from"
+msgstr ""
+
+#: src/Checkout/ShippingMethod.php:73
+msgid "Goods after discounts for at least this amount are shipped free of charge. Empty: never."
+msgstr ""
+
+#: src/Checkout/ShippingMethod.php:94
+msgid "Please enter an amount that is not negative."
+msgstr ""
+
+#: src/CustomerView.php:48
+msgid "Tracking number:"
+msgstr ""
+
+#: src/Directory/Sync.php:192
+msgid "The directory of the carrier does not end."
+msgstr ""
+
+#. translators: 1: number of rows received, 2: number of rows expected.
+#: src/Directory/Sync.php:245
+msgid "The directory is incomplete: %1$d rows instead of at least %2$d."
+msgstr ""
+
+#: src/Privacy.php:54
+msgid "Tracking number"
+msgstr ""
+
+#: src/Privacy.php:82
+msgid "When you choose delivery to a Nova Poshta branch or parcel locker, we pass your name, your phone number and the chosen point to Nova Poshta, which delivers the parcel. To show the price at the checkout we pass on only the city, the size and the value of the parcel."
+msgstr ""
+
+#: src/RefusalText.php:26
+msgid "This point is closed. Please choose another one."
+msgstr ""
+
+#: src/RefusalText.php:27
+msgid "The parcel is too heavy for this point. Please choose another one."
+msgstr ""
+
+#: src/RefusalText.php:28
+msgid "The parcel is too big for this point. Please choose another one."
+msgstr ""
+
+#: src/Settings.php:224
+msgid "sender"
+msgstr ""
+
+#: src/Settings.php:225
+msgid "phone of the sender"
+msgstr ""
+
+#. translators: %s: list of settings.
+#: src/Settings.php:226 src/Shipment/LabelService.php:308
+msgid "branch you ship from"
+msgstr ""
+
+#: src/Shipment/LabelService.php:105
+msgid "An earlier request had made this label after all. It has the point and the measurements of that request, so please compare them."
+msgstr ""
+
+#: src/Shipment/LabelService.php:123
+msgid "The label took too long to prepare. Please try again."
+msgstr ""
+
+#. translators: %s: what went wrong.
+#: src/Shipment/LabelService.php:131
+msgid "%s The label may exist. The shop checks this in a few minutes and does not create a second one before."
+msgstr ""
+
+#: src/Shipment/LabelService.php:161
+msgid "The request was interrupted before it was sent. You can try again."
+msgstr ""
+
+#: src/Shipment/LabelService.php:180
+msgid "The carrier has no label for this order. You can create it again."
+msgstr ""
+
+#: src/Shipment/LabelService.php:198 src/Shipment/LabelService.php:237
+msgid "This has changed in the meantime. Please look at it again."
+msgstr ""
+
+#. translators: 1: carrier, 2: tracking number.
+#: src/Shipment/LabelService.php:216
+msgid "%1$s label %2$s deleted."
+msgstr ""
+
+#: src/Shipment/LabelService.php:233
+msgid "A new label can be missing in the cabinet for a few minutes. Please look there again later."
+msgstr ""
+
+#. translators: 1: carrier, 2: tracking number or reference.
+#: src/Shipment/LabelService.php:241
+msgid "%1$s label %2$s forgotten by the shop. It was not deleted at the carrier."
+msgstr ""
+
+#. translators: 1: carrier, 2: reason.
+#: src/Shipment/LabelService.php:266
+msgid "%1$s label not created: %2$s"
+msgstr ""
+
+#: src/Shipment/LabelService.php:298
+msgid "Labels can be created for orders that are processing, on hold or completed."
+msgstr ""
+
+#: src/Shipment/LabelService.php:314
+msgid "Please choose a branch or a parcel locker for this order."
+msgstr ""
+
+#: src/Shipment/LabelService.php:328
+msgid "The order needs a Ukrainian phone number of the recipient."
+msgstr ""
+
+#: src/Shipment/LabelService.php:332
+msgid "The order needs the first and last name of the recipient."
+msgstr ""
+
+#: src/Shipment/LabelService.php:336
+msgid "Please enter the declared value in hryvnias."
+msgstr ""
+
+#. translators: 1: carrier, 2: tracking number.
+#: src/Shipment/LabelService.php:400
+msgid "%1$s label %2$s created."
+msgstr ""
+
+#. translators: 1: carrier, 2: tracking numbers.
+#: src/Shipment/LabelService.php:407
+msgid "%1$s has more than one label for this order. Please delete in the business cabinet: %2$s."
+msgstr ""
+
+#: src/Shipment/LabelService.php:410
+msgid "The shipment was removed in the meantime."
+msgstr ""
+
+#: src/Shipment/LabelService.php:429
+msgid "It is not clear yet whether the last request made a label. Check that first."
+msgstr ""
+
+#: src/Shipment/LabelService.php:430
+msgid "The label is being created right now."
+msgstr ""
+
+#. translators: 1: carrier, 2: tracking number, 3: status text of the carrier.
+#: src/Shipment/Tracker.php:156
+msgid "%1$s, parcel %2$s: %3$s"
+msgstr ""

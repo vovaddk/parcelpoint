@@ -1,0 +1,76 @@
+<?xml version="1.0"?>
+<ruleset name="Parcelpoint">
+	<description>WordPress Coding Standards for the plugin, PHP compatibility for everything.</description>
+
+	<file>parcelpoint.php</file>
+	<file>uninstall.php</file>
+	<file>src</file>
+	<file>playground</file>
+
+	<arg name="extensions" value="php"/>
+	<arg name="basepath" value="."/>
+	<arg name="parallel" value="8"/>
+	<arg name="cache" value=".cache/phpcs"/>
+	<arg name="colors"/>
+	<arg value="sp"/>
+
+	<config name="minimum_wp_version" value="6.8"/>
+	<config name="testVersion" value="8.1-"/>
+
+	<rule ref="WordPress">
+		<!-- Classes are loaded by PSR-4 names. -->
+		<exclude name="WordPress.Files.FileName"/>
+		<exclude name="Squiz.Commenting.FunctionComment.MissingParamTag"/>
+		<exclude name="Squiz.Commenting.VariableComment.Missing"/>
+		<!-- Does not understand list<string> or \Closure(): Foo, which PHPStan checks. -->
+		<exclude name="Squiz.Commenting.FunctionComment.IncorrectTypeHint"/>
+	</rule>
+
+	<!-- The directory and the shipments live in custom tables, so every query is a direct one. -->
+	<rule ref="WordPress.DB.DirectDatabaseQuery">
+		<exclude-pattern>src/Storage/*</exclude-pattern>
+	</rule>
+
+	<!-- The one place where queries are prepared. -->
+	<rule ref="WordPress.DB.PreparedSQL.NotPrepared">
+		<exclude-pattern>src/Storage/Database.php</exclude-pattern>
+	</rule>
+
+	<!-- Exception messages are escaped where they are printed. -->
+	<rule ref="WordPress.Security.EscapeOutput.ExceptionNotEscaped">
+		<exclude-pattern>src/*</exclude-pattern>
+	</rule>
+
+	<!-- Shop managers have it from WooCommerce. -->
+	<rule ref="WordPress.WP.Capabilities">
+		<properties>
+			<property name="custom_capabilities" type="array">
+				<element value="manage_woocommerce"/>
+				<element value="edit_shop_orders"/>
+			</property>
+		</properties>
+	</rule>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="parcelpoint"/>
+			</property>
+		</properties>
+	</rule>
+
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="parcelpoint"/>
+			</property>
+		</properties>
+	</rule>
+
+	<rule ref="PHPCompatibilityWP"/>
+
+	<!-- Does not know the methods of an enum. -->
+	<rule ref="PHPCompatibility.Variables.ForbiddenThisUseContexts.OutsideObjectContext">
+		<exclude-pattern>src/Domain/TrackingStage.php</exclude-pattern>
+	</rule>
+</ruleset>

@@ -1,0 +1,37 @@
+{
+	"name": "vovaddk/parcelpoint",
+	"description": "Unofficial WooCommerce shipping to Nova Poshta branches and parcel lockers.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=8.1"
+	},
+	"require-dev": {
+		"php-stubs/woocommerce-stubs": "^11.3",
+		"phpcompatibility/phpcompatibility-wp": "^2.1",
+		"phpstan/phpstan": "^2.4",
+		"phpstan/phpstan-phpunit": "^2.0",
+		"phpunit/phpunit": "^10.5",
+		"szepeviktor/phpstan-wordpress": "^2.0",
+		"wp-coding-standards/wpcs": "^3.4"
+	},
+	"autoload": {
+		"psr-4": {
+			"Parcelpoint\\": "src/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"Parcelpoint\\Tests\\": "tests/"
+		}
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		},
+		"platform": {
+			"php": "8.1.0"
+		},
+		"sort-packages": true
+	}
+}

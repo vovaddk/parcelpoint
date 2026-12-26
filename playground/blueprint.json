@@ -1,0 +1,20 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "steps": [
+    {
+      "step": "defineWpConfigConsts",
+      "consts": { "AUTOMATIC_UPDATER_DISABLED": true, "WP_DEBUG": true, "WP_DEBUG_LOG": true, "WP_DEBUG_DISPLAY": false, "SCRIPT_DEBUG": true }
+    },
+    { "step": "setSiteOptions", "options": { "permalink_structure": "/%postname%/" } },
+    {
+      "step": "installPlugin",
+      "pluginData": { "resource": "wordpress.org/plugins", "slug": "woocommerce" },
+      "options": { "activate": true }
+    },
+    { "step": "activatePlugin", "pluginPath": "parcelpoint/parcelpoint.php" },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/wordpress/wp-load.php'; require '/wordpress/wp-content/plugins/parcelpoint/playground/setup.php';"
+    }
+  ]
+}

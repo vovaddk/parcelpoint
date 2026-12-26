@@ -1,0 +1,24 @@
+includes:
+	- vendor/szepeviktor/phpstan-wordpress/extension.neon
+	- vendor/phpstan/phpstan-phpunit/extension.neon
+	- vendor/phpstan/phpstan-phpunit/rules.neon
+
+parameters:
+	level: 8
+	# WC()->cart and WC()->session are null outside the shop, whatever the PHPDoc of WooCommerce says.
+	treatPhpDocTypesAsCertain: false
+	tmpDir: .cache/phpstan
+	paths:
+		- parcelpoint.php
+		- uninstall.php
+		- src
+		- playground
+		- tests
+	scanFiles:
+		- vendor/php-stubs/woocommerce-stubs/woocommerce-stubs.php
+		- vendor/php-stubs/woocommerce-stubs/woocommerce-packages-stubs.php
+	bootstrapFiles:
+		- tests/support/phpstan-bootstrap.php
+	dynamicConstantNames:
+		- PARCELPOINT_VERSION
+		- SCRIPT_DEBUG

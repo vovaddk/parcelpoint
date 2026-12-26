@@ -1,0 +1,506 @@
+msgid ""
+msgstr "Project-Id-Version: Parcelpoint\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nLanguage: uk\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\nX-Domain: parcelpoint\n"
+
+#. Plugin Name of the plugin
+msgid "Parcelpoint"
+msgstr "Parcelpoint"
+
+#. Description of the plugin
+msgid "Unofficial WooCommerce extension for shipping to Nova Poshta branches and parcel lockers. Not affiliated with, endorsed or supported by Nova Poshta."
+msgstr "Неофіційне розширення WooCommerce для доставки у відділення й поштомати Нової пошти. Не пов’язане з Новою поштою, не схвалене й не підтримуване нею."
+
+msgid "Being created"
+msgstr "Створюється"
+
+msgid "Being checked"
+msgstr "Перевіряється"
+
+msgid "Failed"
+msgstr "Не вдалося"
+
+#. translators: %s: carrier.
+msgid "Create %s labels"
+msgstr "Створити накладні %s"
+
+msgid "None of these orders needs a label."
+msgstr "Жодному з цих замовлень накладна не потрібна."
+
+#. translators: %d: number of labels.
+msgid "%d label is being created in the background. Problems are written to the notes of the order."
+msgid_plural "%d labels are being created in the background. Problems are written to the notes of the order."
+msgstr[0] "%d накладна створюється у фоні. Про проблеми буде написано в примітках до замовлення."
+msgstr[1] "%d накладні створюються у фоні. Про проблеми буде написано в примітках до замовлень."
+msgstr[2] "%d накладних створюються у фоні. Про проблеми буде написано в примітках до замовлень."
+
+msgid "No answer from the shop. Please reload the page before you try again."
+msgstr "Магазин не відповів. Перезавантажте сторінку, перш ніж пробувати знову."
+
+msgid "Before a new label is requested, the shop looks once more for one from the last request."
+msgstr "Перш ніж створити нову накладну, магазин ще раз шукає ту, яку міг створити останній запит."
+
+#. translators: %s: list of settings.
+msgid "Please complete the settings first: %s."
+msgstr "Спершу заповніть налаштування: %s."
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "The customer pays on delivery. This extension does not ask the carrier to collect money, so please arrange that yourself."
+msgstr "Покупець платить під час отримання. Це розширення не доручає перевізнику приймати гроші, тож подбайте про це самі."
+
+msgid "Weight, kg"
+msgstr "Вага, кг"
+
+msgid "Length, cm"
+msgstr "Довжина, см"
+
+msgid "Width, cm"
+msgstr "Ширина, см"
+
+msgid "Height, cm"
+msgstr "Висота, см"
+
+msgid "Declared value, UAH"
+msgstr "Оголошена вартість, грн"
+
+msgid "Create label"
+msgstr "Створити накладну"
+
+msgid "The label is being created."
+msgstr "Накладна створюється."
+
+msgid "The carrier did not answer clearly, so the label may exist. The shop looks for it in the background. No second label is created before that is known."
+msgstr "Перевізник не дав чіткої відповіді, тож накладна може існувати. Магазин шукає її у фоні. Поки це не з’ясовано, друга накладна не створюється."
+
+msgid "Check now"
+msgstr "Перевірити зараз"
+
+msgid "The data of this parcel was erased."
+msgstr "Дані цієї посилки стерто."
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Label created"
+msgstr "Накладну створено"
+
+msgid "Cost"
+msgstr "Вартість"
+
+msgid "Expected"
+msgstr "Очікується"
+
+msgid "Print label"
+msgstr "Друкувати накладну"
+
+msgid "Delete this label at the carrier? This cannot be undone."
+msgstr "Видалити цю накладну в перевізника? Скасувати це не можна."
+
+msgid "Delete label"
+msgstr "Видалити накладну"
+
+msgid "Only go on if your business cabinet shows no label for this order. The shop forgets the label and lets you create a new one. Nothing is deleted at the carrier."
+msgstr "Продовжуйте, лише якщо у вашому бізнес-кабінеті немає накладної для цього замовлення. Магазин забуде її й дозволить створити нову. У перевізника нічого не видаляється."
+
+msgid "The cabinet has no such label"
+msgstr "У кабінеті немає такої накладної"
+
+msgid "You are not allowed to do this."
+msgstr "Вам не дозволено це робити."
+
+msgid "Weight and dimensions must be numbers above 0."
+msgstr "Вага й розміри мають бути числами, більшими за 0."
+
+msgid "This order has no label."
+msgstr "Це замовлення не має накладної."
+
+msgid "Nova Poshta (Parcelpoint)"
+msgstr "Нова пошта (Parcelpoint)"
+
+msgid "Save the API key to load the senders"
+msgstr "Збережіть ключ API, щоб завантажити відправників"
+
+msgid "Leave the order as it is"
+msgstr "Не змінювати замовлення"
+
+msgid "Account"
+msgstr "Обліковий запис"
+
+msgid "Parcelpoint is an unofficial extension. It is not affiliated with Nova Poshta."
+msgstr "Parcelpoint — неофіційне розширення. Воно не пов’язане з Новою поштою."
+
+msgid "API key"
+msgstr "Ключ API"
+
+msgid "Sender"
+msgstr "Відправник"
+
+msgid "Phone of the sender"
+msgstr "Телефон відправника"
+
+msgid "Branch you ship from"
+msgstr "Відділення, з якого ви відправляєте"
+
+msgid "You pay the carrier"
+msgstr "Як ви платите перевізнику"
+
+msgid "Without cash needs a contract with the carrier."
+msgstr "Для безготівкової оплати потрібен договір із перевізником."
+
+msgid "In cash"
+msgstr "Готівкою"
+
+msgid "Without cash"
+msgstr "Безготівково"
+
+msgid "Parcel"
+msgstr "Посилка"
+
+msgid "Used for products without weight or dimensions."
+msgstr "Для товарів без ваги або розмірів."
+
+msgid "Weight of an item, kg"
+msgstr "Вага одиниці товару, кг"
+
+msgid "Box length, cm"
+msgstr "Довжина коробки, см"
+
+msgid "Box width, cm"
+msgstr "Ширина коробки, см"
+
+msgid "Box height, cm"
+msgstr "Висота коробки, см"
+
+msgid "Contents on the label"
+msgstr "Опис вмісту на накладній"
+
+msgid "Checkout and orders"
+msgstr "Оформлення й замовлення"
+
+msgid "Address"
+msgstr "Адреса"
+
+msgid "Street, city, region and postcode are optional for addresses in Ukraine. Orders with another shipping method are still refused without them."
+msgstr "Вулиця, місто, область та індекс не обов’язкові для адрес в Україні. Замовлення з іншим способом доставки без них однаково не приймаються."
+
+msgid "When the parcel was collected"
+msgstr "Коли посилку забрали"
+
+msgid "When the parcel was refused"
+msgstr "Коли від посилки відмовилися"
+
+msgid "Branch directory"
+msgstr "Довідник відділень"
+
+msgid "Set in wp-config.php"
+msgstr "Задано у wp-config.php"
+
+msgid "Saved. Type a new one to replace it"
+msgstr "Збережено. Введіть новий, щоб замінити"
+
+msgid "Remove the saved key"
+msgstr "Видалити збережений ключ"
+
+#. translators: %s: name of a PHP constant.
+msgid "Safer: define %s in wp-config.php. Then the key is not in the database."
+msgstr "Безпечніше: задайте %s у wp-config.php. Тоді ключа немає в базі даних."
+
+msgid "You can choose it as soon as the directory has been downloaded."
+msgstr "Вибрати можна буде, щойно завантажиться довідник."
+
+#. translators: 1: number of cities, 2: number of points, 3: date and time.
+msgid "%1$s cities, %2$s points, updated %3$s."
+msgstr "Міст: %1$s, точок видачі: %2$s, оновлено %3$s."
+
+msgid "Not downloaded yet. Until then the shipping method is not offered."
+msgstr "Ще не завантажено. Доти спосіб доставки не пропонується."
+
+#. translators: %s: message of the carrier.
+msgid "The last download failed: %s"
+msgstr "Останнє завантаження не вдалося: %s"
+
+#. translators: %d: page number.
+msgid "Downloading cities, page %d."
+msgstr "Завантажуються міста, сторінка %d."
+
+#. translators: %d: page number.
+msgid "Downloading points, page %d."
+msgstr "Завантажуються точки видачі, сторінка %d."
+
+msgid "Update now"
+msgstr "Оновити зараз"
+
+msgid "The carrier needs a phone number, but the phone field of your checkout is not required. Customers will learn that only when they place the order."
+msgstr "Перевізнику потрібен номер телефону, а поле телефону у вашому оформленні не обов’язкове. Покупці дізнаються про це, лише коли підтверджуватимуть замовлення."
+
+msgid "The API key was not saved: it consists of letters and digits only."
+msgstr "Ключ API не збережено: він складається лише з літер і цифр."
+
+msgid "The phone of the sender was not saved: it is not a Ukrainian number."
+msgstr "Телефон відправника не збережено: це не український номер."
+
+#. translators: %s: name of the field.
+msgid "\"%s\" was not saved: it must be a number above 0."
+msgstr "Поле «%s» не збережено: потрібне число, більше за 0."
+
+#. translators: %s: message of the carrier.
+msgid "The senders could not be loaded: %s"
+msgstr "Не вдалося завантажити відправників: %s"
+
+msgid "The API key is missing."
+msgstr "Немає ключа API."
+
+msgid "The carrier did not return a PDF file."
+msgstr "Перевізник не повернув файл PDF."
+
+msgid "The carrier sent an answer that cannot be read."
+msgstr "Відповідь перевізника неможливо прочитати."
+
+msgid "The carrier refused without giving a reason."
+msgstr "Перевізник відмовив без пояснення."
+
+msgid "The carrier cannot be reached."
+msgstr "Немає зв’язку з перевізником."
+
+msgid "The carrier did not answer in time."
+msgstr "Перевізник не відповів вчасно."
+
+#. translators: %d: HTTP status code.
+msgid "The carrier answered with HTTP status %d."
+msgstr "Перевізник відповів статусом HTTP %d."
+
+msgid "Nova Poshta"
+msgstr "Нова пошта"
+
+msgid "The carrier sent no price."
+msgstr "Перевізник не надіслав ціни."
+
+msgid "The carrier did not accept the recipient."
+msgstr "Перевізник не прийняв отримувача."
+
+msgid "The carrier confirmed the label but sent no number."
+msgstr "Перевізник підтвердив накладну, але не надіслав номера."
+
+msgid "The list of labels at the carrier could not be read to its end."
+msgstr "Список накладних у перевізника не вдалося прочитати до кінця."
+
+msgid "City or village"
+msgstr "Місто або село"
+
+msgid "Type the first letters, in Ukrainian or in Latin letters."
+msgstr "Введіть перші літери — українською або латиницею."
+
+msgid "Branch or parcel locker"
+msgstr "Відділення або поштомат"
+
+msgid "Type the number or the street."
+msgstr "Введіть номер або вулицю."
+
+msgid "Choose the city first."
+msgstr "Спершу виберіть місто."
+
+msgid "Show"
+msgstr "Показувати"
+
+msgid "All"
+msgstr "Усі"
+
+msgid "Branches"
+msgstr "Відділення"
+
+msgid "Parcel lockers"
+msgstr "Поштомати"
+
+msgid "Searching…"
+msgstr "Пошук…"
+
+msgid "Nothing found."
+msgstr "Нічого не знайдено."
+
+#. translators: %d: number of search results.
+msgid "Results: %d. Use the arrow keys to choose."
+msgstr "Знайдено: %d. Вибирайте клавішами зі стрілками."
+
+msgid "The search does not work right now. Please try again."
+msgstr "Пошук зараз не працює. Спробуйте ще раз."
+
+msgid "Please choose an entry from the list."
+msgstr "Виберіть варіант зі списку."
+
+msgid "Please choose a Nova Poshta branch or parcel locker."
+msgstr "Виберіть відділення або поштомат Нової пошти."
+
+msgid "Your choice was not saved. Please choose again."
+msgstr "Ваш вибір не збережено. Виберіть ще раз."
+
+msgid "Chosen city"
+msgstr "Вибране місто"
+
+msgid "Chosen delivery point"
+msgstr "Вибрана точка видачі"
+
+msgid "Weight and sides of the parcel"
+msgstr "Вага й розміри посилки"
+
+msgid "Your delivery point has changed in the meantime. Please choose it again and check the price."
+msgstr "Точку видачі тим часом змінено. Виберіть її ще раз і перевірте ціну."
+
+msgid "This delivery point does not exist any more. Please choose another one."
+msgstr "Цієї точки видачі більше немає. Виберіть іншу."
+
+msgid "Nova Poshta needs a Ukrainian phone number of the recipient, for example 067 123 45 67."
+msgstr "Новій пошті потрібен український номер телефону отримувача, наприклад 067 123 45 67."
+
+#. translators: %s: list of address fields.
+msgid "This shipping method needs your address. Please fill in: %s."
+msgstr "Для цього способу доставки потрібна ваша адреса. Заповніть: %s."
+
+msgid "Delivery point"
+msgstr "Точка видачі"
+
+msgid "Nova Poshta branch or parcel locker"
+msgstr "Відділення або поштомат Нової пошти"
+
+msgid "The customer picks a branch or a parcel locker at the checkout. Unofficial extension, not affiliated with Nova Poshta."
+msgstr "Покупець вибирає відділення або поштомат під час оформлення. Неофіційне розширення, не пов’язане з Новою поштою."
+
+msgid "Name"
+msgstr "Назва"
+
+msgid "Nova Poshta: branch or parcel locker"
+msgstr "Нова пошта: відділення або поштомат"
+
+msgid "Tax status"
+msgstr "Оподаткування"
+
+msgid "Taxable"
+msgstr "Оподатковується"
+
+msgid "None"
+msgstr "Немає"
+
+msgid "Live price"
+msgstr "Актуальна ціна"
+
+msgid "Ask the carrier for the price (only for shops that sell in hryvnias)"
+msgstr "Запитувати ціну в перевізника (лише для магазинів, що продають у гривнях)"
+
+msgid "Fixed price"
+msgstr "Фіксована ціна"
+
+msgid "Used without a live price, until the customer has chosen a city, and when the carrier does not answer."
+msgstr "Діє, коли актуальної ціни немає, доки покупець не вибрав місто і коли перевізник не відповідає."
+
+msgid "Free from"
+msgstr "Безкоштовно від"
+
+msgid "Goods after discounts for at least this amount are shipped free of charge. Empty: never."
+msgstr "Якщо товари після знижок коштують щонайменше стільки, доставка безкоштовна. Порожнє поле: ніколи."
+
+msgid "Please enter an amount that is not negative."
+msgstr "Введіть суму, не меншу за нуль."
+
+msgid "Tracking number:"
+msgstr "Номер накладної:"
+
+msgid "The directory of the carrier does not end."
+msgstr "Довідник перевізника не закінчується."
+
+#. translators: 1: number of rows received, 2: number of rows expected.
+msgid "The directory is incomplete: %1$d rows instead of at least %2$d."
+msgstr "Довідник неповний: %1$d рядків замість щонайменше %2$d."
+
+msgid "Tracking number"
+msgstr "Номер накладної"
+
+msgid "When you choose delivery to a Nova Poshta branch or parcel locker, we pass your name, your phone number and the chosen point to Nova Poshta, which delivers the parcel. To show the price at the checkout we pass on only the city, the size and the value of the parcel."
+msgstr "Коли ви вибираєте доставку у відділення або поштомат Нової пошти, ми передаємо ваше ім’я, номер телефону й вибрану точку видачі Новій пошті, яка доставляє посилку. Щоб показати ціну під час оформлення, ми передаємо лише місто, розміри та вартість посилки."
+
+msgid "This point is closed. Please choose another one."
+msgstr "Ця точка видачі зачинена. Виберіть іншу."
+
+msgid "The parcel is too heavy for this point. Please choose another one."
+msgstr "Посилка заважка для цієї точки видачі. Виберіть іншу."
+
+msgid "The parcel is too big for this point. Please choose another one."
+msgstr "Посилка завелика для цієї точки видачі. Виберіть іншу."
+
+msgid "sender"
+msgstr "відправник"
+
+msgid "phone of the sender"
+msgstr "телефон відправника"
+
+#. translators: %s: list of settings.
+msgid "branch you ship from"
+msgstr "відділення, з якого ви відправляєте"
+
+msgid "An earlier request had made this label after all. It has the point and the measurements of that request, so please compare them."
+msgstr "Цю накладну все-таки створив попередній запит. У ній точка видачі й розміри з того запиту, тож звірте їх."
+
+msgid "The label took too long to prepare. Please try again."
+msgstr "Підготовка накладної тривала задовго. Спробуйте ще раз."
+
+#. translators: %s: what went wrong.
+msgid "%s The label may exist. The shop checks this in a few minutes and does not create a second one before."
+msgstr "%s Накладна може існувати. Магазин перевірить це за кілька хвилин і доти не створюватиме другої."
+
+msgid "The request was interrupted before it was sent. You can try again."
+msgstr "Запит перервався до надсилання. Можна спробувати ще раз."
+
+msgid "The carrier has no label for this order. You can create it again."
+msgstr "У перевізника немає накладної для цього замовлення. Її можна створити знову."
+
+msgid "This has changed in the meantime. Please look at it again."
+msgstr "Дані тим часом змінилися. Перегляньте їх ще раз."
+
+#. translators: 1: carrier, 2: tracking number.
+msgid "%1$s label %2$s deleted."
+msgstr "%1$s: накладну %2$s видалено."
+
+msgid "A new label can be missing in the cabinet for a few minutes. Please look there again later."
+msgstr "Нова накладна може з’явитися в кабінеті лише за кілька хвилин. Перевірте там ще раз пізніше."
+
+#. translators: 1: carrier, 2: tracking number or reference.
+msgid "%1$s label %2$s forgotten by the shop. It was not deleted at the carrier."
+msgstr "%1$s: магазин забув накладну %2$s. У перевізника її не видалено."
+
+#. translators: 1: carrier, 2: reason.
+msgid "%1$s label not created: %2$s"
+msgstr "%1$s: накладну не створено: %2$s"
+
+msgid "Labels can be created for orders that are processing, on hold or completed."
+msgstr "Накладні можна створювати для замовлень, що обробляються, на утриманні або виконані."
+
+msgid "Please choose a branch or a parcel locker for this order."
+msgstr "Виберіть відділення або поштомат для цього замовлення."
+
+msgid "The order needs a Ukrainian phone number of the recipient."
+msgstr "Замовленню потрібен український номер телефону отримувача."
+
+msgid "The order needs the first and last name of the recipient."
+msgstr "Замовленню потрібні ім’я та прізвище отримувача."
+
+msgid "Please enter the declared value in hryvnias."
+msgstr "Введіть оголошену вартість у гривнях."
+
+#. translators: 1: carrier, 2: tracking number.
+msgid "%1$s label %2$s created."
+msgstr "%1$s: створено накладну %2$s."
+
+#. translators: 1: carrier, 2: tracking numbers.
+msgid "%1$s has more than one label for this order. Please delete in the business cabinet: %2$s."
+msgstr "%1$s має більше ніж одну накладну для цього замовлення. Видаліть зайві в бізнес-кабінеті: %2$s."
+
+msgid "The shipment was removed in the meantime."
+msgstr "Відправлення тим часом видалено."
+
+msgid "It is not clear yet whether the last request made a label. Check that first."
+msgstr "Ще не з’ясовано, чи створив накладну останній запит. Спершу перевірте це."
+
+msgid "The label is being created right now."
+msgstr "Накладна саме створюється."
+
+#. translators: 1: carrier, 2: tracking number, 3: status text of the carrier.
+msgid "%1$s, parcel %2$s: %3$s"
+msgstr "%1$s, посилка %2$s: %3$s"
