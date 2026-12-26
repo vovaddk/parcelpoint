@@ -181,15 +181,19 @@ On one Windows computer, on 26 December 2026:
 | --- | --- |
 | ESLint, PHPCS, PHPStan level 8, translation up to date | passed |
 | 42 unit tests | passed |
-| 75 integration tests on SQLite, WordPress 7.2 and WooCommerce 11.4.1, with each order storage | 74 passed, 1 skipped |
-| The same on WordPress 6.8 and WooCommerce 10.0.4 | 74 and 73 passed, 1 and 2 skipped. PHPUnit still ends with an error code, because of a warning from the SQLite plugin and three PHP 8.5 deprecations in WooCommerce |
+| 76 integration tests on SQLite, WordPress 7.2 and WooCommerce 11.4.1, with each order storage | 75 passed, 1 skipped |
+| The same on WordPress 6.8 and WooCommerce 10.0.4 | 75 and 74 passed, 1 and 2 skipped. PHPUnit still ends with an error code, because of a warning from the SQLite plugin and three PHP 8.5 deprecations in WooCommerce |
 | 12 browser tests on the demo shop: Chromium on a desktop and in phone size, with axe on the picker | passed |
+
+GitHub Actions repeats the static checks, the browser tests and, on MariaDB 11.4, all 76 integration tests: with PHP 8.3,
+WordPress 7.2 and WooCommerce 11.4.1, and with PHP 8.1, WordPress 6.8 and WooCommerce 10.0.4. Nothing is skipped there, so
+the test with parallel requests runs too. The first run failed on the older versions and showed that an unwritable log could
+stop a checkout. That is fixed and has a test.
 
 **Not tested:**
 
 - **The real API.** See above.
-- **MariaDB and parallel requests.** They only run in GitHub Actions or with Docker. The Docker files were only checked for
-  their syntax.
+- **The Docker demo** (`npm run docker:demo`). Only its database, the stand-in and the test container run in GitHub Actions.
 - Real phones and screen readers, Safari and Firefox, multisite networks, other themes and other checkout plugins.
 
 ## Limits
