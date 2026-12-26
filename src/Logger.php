@@ -24,7 +24,7 @@ class Logger {
 	 * @param float  $started Start time.
 	 */
 	public function debug( string $method, float $started ): void {
-		wc_get_logger()->debug( sprintf( '%s: %d ms', $method, self::since( $started ) ), array( 'source' => 'parcelpoint' ) );
+		self::write( 'debug', sprintf( '%s: %d ms', $method, self::since( $started ) ) );
 	}
 
 	/**
@@ -35,7 +35,7 @@ class Logger {
 	 * @param float  $started Start time.
 	 */
 	public function error( string $method, string $message, float $started ): void {
-		wc_get_logger()->error( sprintf( '%s: %d ms, %s', $method, self::since( $started ), $message ), array( 'source' => 'parcelpoint' ) );
+		self::write( 'error', sprintf( '%s: %d ms, %s', $method, self::since( $started ), $message ) );
 	}
 
 	/**
@@ -44,7 +44,21 @@ class Logger {
 	 * @param string $message Message without personal data.
 	 */
 	public function warning( string $message ): void {
-		wc_get_logger()->warning( $message, array( 'source' => 'parcelpoint' ) );
+		self::write( 'warning', $message );
+	}
+
+	/**
+	 * Writes a line. A log that cannot be written, for example without access to its folder, must not stop an order.
+	 *
+	 * @param string $level   Level.
+	 * @param string $message Message.
+	 */
+	private static function write( string $level, string $message ): void {
+		try {
+			wc_get_logger()->log( $level, $message, array( 'source' => 'parcelpoint' ) );
+		} catch ( \Throwable $error ) {
+			unset( $error );
+		}
 	}
 
 	/**

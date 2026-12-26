@@ -173,6 +173,30 @@ final class CheckoutTest extends IntegrationTestCase {
 		self::assertSame( array( 'Львів', $point->name, '81.00' ), array( $order->get_shipping_city(), $order->get_shipping_address_1(), wc_format_decimal( $order->get_shipping_total(), 2 ) ) );
 	}
 
+	public function test_a_broken_log_does_not_stop_the_checkout(): void {
+		$logged = 0;
+		$break  = static function ( string $message, string $level, array $context ) use ( &$logged ): string {
+			if ( 'parcelpoint' === $context['source'] ) {
+				++$logged;
+				throw new \TypeError( 'The log folder cannot be written.' );
+			}
+
+			return $message;
+		};
+		self::fill_cart();
+		self::choose( self::point() );
+		self::control( 'down', 'getDocumentPrice' );
+		add_filter( 'woocommerce_logger_log_message', $break, 10, 3 );
+
+		try {
+			self::assertSame( 95.0, self::price() );
+		} finally {
+			remove_filter( 'woocommerce_logger_log_message', $break );
+		}
+
+		self::assertGreaterThan( 0, $logged );
+	}
+
 	public function test_an_outage_does_not_stop_an_order(): void {
 		$point = self::point();
 		self::control( 'down' );

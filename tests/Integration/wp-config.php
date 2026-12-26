@@ -26,6 +26,8 @@ foreach ( array( 'AUTH_KEY', 'SECURE_AUTH_KEY', 'LOGGED_IN_KEY', 'NONCE_KEY', 'A
 define( 'WP_DEBUG', ! getenv( 'TEST_INSTALLING' ) );
 define( 'WP_DEBUG_DISPLAY', true );
 define( 'DISABLE_WP_CRON', true );
+// Without this WordPress wants FTP when the files belong to somebody else, as in some versions of the Docker image.
+define( 'FS_METHOD', 'direct' );
 define( 'WP_HTTP_BLOCK_EXTERNAL', true );
 define( 'WP_ACCESSIBLE_HOSTS', '127.0.0.1,mock' );
 define( 'PARCELPOINT_API_URL', getenv( 'TEST_MOCK_URL' ) . '/v2.0/json/' );
